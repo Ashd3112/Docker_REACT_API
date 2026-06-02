@@ -98,4 +98,9 @@ If you are developing locally without Docker:
 │   ├── vite.config.ts           # Local Dev server and Proxy settings
 │   └── Dockerfile               # React build & Nginx hosting
 └── docker-compose.yml           # Microservice orchestration descriptor
+
 ```
+<img width="1902" height="854" alt="image" src="https://github.com/user-attachments/assets/5595550d-da4f-42f7-8c5a-e0a3206f0b7a" />
+<img width="1118" height="504" alt="image" src="https://github.com/user-attachments/assets/59b02cd8-195f-4d24-b317-cf4804adef23" />
+
+
