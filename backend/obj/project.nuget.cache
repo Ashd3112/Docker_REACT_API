@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "hcvrqkXvMM0=",
+  "success": true,
+  "projectFilePath": "D:\\DotNetPractice\\Docker_REACT_API\\backend\\backend.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ashwini.Desale\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "C:\\Users\\Ashwini.Desale\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

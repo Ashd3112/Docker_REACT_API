@@ -1,0 +1,324 @@
+/* Main Layout and Component Styles */
+
+.dashboard-container {
+  max-width: 1300px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+  box-sizing: border-box;
+}
+
+/* Header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid hsl(var(--card-border));
+}
+
+.brand-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--info)));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.5px;
+}
+
+.status-badge {
+  display: flex;
+  align-items: center;
+  background: hsl(var(--card-bg));
+  border: 1px solid hsl(var(--card-border));
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Grid Layout */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 2fr 1fr;
+  }
+  .full-width {
+    grid-column: span 2;
+  }
+}
+
+/* Section Header */
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: hsl(var(--text-primary));
+}
+
+.section-title svg {
+  color: hsl(var(--primary));
+}
+
+/* Metric Cards */
+.metrics-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.metric-card {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.metric-label {
+  font-size: 0.85rem;
+  color: hsl(var(--text-secondary));
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem;
+}
+
+.metric-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  color: hsl(var(--text-primary));
+}
+
+.metric-footer {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: hsl(var(--success));
+}
+
+/* Status Cards & Lists */
+.card-content {
+  padding: 1.5rem;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.85rem 1rem;
+  background: hsl(var(--bg-dark) / 0.4);
+  border: 1px solid hsl(var(--card-border));
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.task-item:hover {
+  border-color: hsl(var(--primary) / 0.3);
+  background: hsl(var(--bg-dark) / 0.6);
+}
+
+.task-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.task-title {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: hsl(var(--text-primary));
+}
+
+.task-desc {
+  font-size: 0.8rem;
+  color: hsl(var(--text-secondary));
+}
+
+.task-status {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.status-active {
+  background: hsl(var(--primary) / 0.15);
+  color: hsl(var(--primary-hover));
+  border: 1px solid hsl(var(--primary) / 0.3);
+}
+
+.status-pending {
+  background: hsl(var(--warning) / 0.15);
+  color: #f59e0b;
+  border: 1px solid #f59e0b33;
+}
+
+.btn-delete {
+  background: transparent;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.btn-delete:hover {
+  background: #ef44441a;
+  transform: scale(1.1);
+}
+
+/* Forms */
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid hsl(var(--card-border));
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: hsl(var(--text-secondary));
+}
+
+.form-input {
+  background: hsl(var(--bg-dark) / 0.6);
+  border: 1px solid hsl(var(--card-border));
+  color: hsl(var(--text-primary));
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: hsl(var(--primary));
+  box-shadow: 0 0 0 2px hsl(var(--primary) / 0.2);
+}
+
+.btn-primary {
+  background: hsl(var(--primary));
+  color: white;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.9rem;
+}
+
+.btn-primary:hover {
+  background: hsl(var(--primary-hover));
+  box-shadow: 0 0 12px hsl(var(--primary) / 0.4);
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+/* Console Logs / Diagnostics Terminal */
+.console-log {
+  background: #090d16;
+  border: 1px solid hsl(var(--card-border));
+  border-radius: 8px;
+  padding: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  max-height: 250px;
+  overflow-y: auto;
+  color: #10b981;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.log-entry {
+  display: flex;
+  gap: 12px;
+  line-height: 1.4;
+}
+
+.log-time {
+  color: hsl(var(--text-secondary));
+  flex-shrink: 0;
+}
+
+.log-message {
+  word-break: break-all;
+}
+
+/* Service status grid */
+.services-status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.service-status-card {
+  padding: 1rem;
+  background: hsl(var(--bg-dark) / 0.4);
+  border: 1px solid hsl(var(--card-border));
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.service-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.service-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.service-port {
+  font-size: 0.75rem;
+  color: hsl(var(--text-secondary));
+  font-family: var(--font-mono);
+}
